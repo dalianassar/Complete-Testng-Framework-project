@@ -1,0 +1,33 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="smoke suite">
+    <test name="smoke test on edge ">
+        <classes>
+            <class name="priority">
+                <methods>
+                    <include name="loginTC"/>
+                </methods>
+            </class>
+            <class name="Dependencies">
+                <methods>
+                    <include name="loginTC"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+    <test name="smoke test on chrom ">
+        <classes>
+            <class name="priority">
+                <methods>
+                    <include name="loginTC"/>
+                </methods>
+            </class>
+            <class name="Dependencies">
+                <methods>
+                    <include name="loginTC"/>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+</suite>
